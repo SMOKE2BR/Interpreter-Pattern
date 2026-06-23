@@ -4,6 +4,14 @@ Este projeto demonstra o uso do **padrão de projeto Interpreter** em Java, apli
 
 ## 📌 Estrutura
 
+
+
+  ***DIAGRAMA DE CLASSES***
+
+  
+<img width="4154" height="2665" alt="603111032-0b959e68-e47a-47ba-826e-8c23eb1687da" src="https://github.com/user-attachments/assets/71335d03-4861-4d0a-ad80-aa92e1cb0d12" />
+
+
 - **Interface**
   - `ExpressaoDesconto` → define o método `interpretar()` para qualquer expressão.
 
